@@ -156,7 +156,10 @@ body.focus .cluster:hover svg { opacity:.9; }
   #detail { left:8px; right:8px; top:8px; width:auto; max-height:55vh; }
   #legend { display:none; }
 }
+/* ---------- embed mode (?embed in the URL): map only, for the portfolio mini-map ---------- */
+html.embed #panel, html.embed #legend { display:none !important; }
 </style>
+<script>if (/[?&]embed\b/.test(location.search)) document.documentElement.classList.add('embed');</script>
 </head>
 <body>
 <div id="map"></div>
